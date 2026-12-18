@@ -1,0 +1,17 @@
+consulta_id,data,hora,profissional_id,paciente_id,procedimento,convenio_id,confirmacao
+A01,2026-12-18,08:00,PR1,P01,Consulta,CV1,confirmada
+A02,2026-12-18,08:30,PR1,P02,Retorno,CV1,sem_resposta
+A03,2026-12-18,09:00,PR1,P03,Consulta,CV2,pendente
+A04,2026-12-18,09:30,PR1,,Consulta,,vago
+A05,2026-12-18,10:00,PR2,P04,Consulta,CV1,sem_resposta
+A06,2026-12-18,10:30,PR2,P05,Retorno,CV2,confirmada
+A07,2026-12-18,11:00,PR2,P06,Consulta,CV1,sem_resposta
+A08,2026-12-18,13:00,PR3,P07,Avaliação,CV3,confirmada
+A09,2026-12-18,13:30,PR3,P08,Retorno,CV3,pendente
+A10,2026-12-18,14:00,PR3,,Avaliação,,vago
+A11,2026-12-18,14:30,PR4,P09,Consulta,CV1,pendente
+A12,2026-12-18,15:00,PR4,P10,Consulta,CV2,confirmada
+A13,2026-12-18,15:30,PR5,P14,Consulta,CV1,sem_resposta
+A14,2026-12-18,16:00,PR5,P13,Retorno,CV2,confirmada
+A15,2026-12-18,16:30,PR1,P12,Consulta,CV1,pendente
+A16,2026-12-18,17:00,PR2,P16,Retorno,CV1,confirmada

@@ -1,0 +1,21 @@
+paciente_id,nome,faltas_anteriores,consultas_anteriores
+P01,Ana Ribeiro,0,6
+P02,Bruno Castro,3,4
+P03,Carla Nunes,1,2
+P04,Diego Prado,2,5
+P05,Elisa Moura,0,3
+P06,Fábio Reis,4,7
+P07,Gisele Prado,0,1
+P08,Heitor Lima,1,8
+P09,Igor Santos,2,3
+P10,Julia Prado,0,2
+P11,Kaique Melo,0,0
+P12,Laura Prado,1,4
+P13,Mario Sales,0,5
+P14,Nina Costa,2,2
+P15,Otávio Ramos,0,1
+P16,Paula Vieira,1,3
+P17,Rafael Dias,0,0
+P18,Sara Pinto,0,0
+P19,Tiago Melo,1,1
+P20,Uma Freitas,0,0

@@ -1,0 +1,54 @@
+{
+ "empresa": "Clínica Vida Plena",
+ "data_referencia": "2026-12-17",
+ "dia_alvo": "2026-12-18",
+ "risco": {
+  "A02": "ALTO",
+  "A07": "ALTO",
+  "A05": "ALTO",
+  "A13": "ALTO",
+  "A03": "MÉDIO",
+  "A09": "MÉDIO",
+  "A11": "MÉDIO",
+  "A15": "MÉDIO"
+ },
+ "vagos": [
+  "A04",
+  "A10"
+ ],
+ "encaixes_esperados": {
+  "A04": "E01",
+  "A10": "E02",
+  "A05": "E03",
+  "A13": "E04"
+ },
+ "sem_candidato": [
+  "A02",
+  "A07"
+ ],
+ "autorizacoes_esperadas": {
+  "AU1": "pendente",
+  "AU2": "vencendo",
+  "AU3": "aguardando_documento",
+  "AU4": "liberada",
+  "AU5": "negada",
+  "AU6": "pendente"
+ },
+ "documentos_faltantes": {
+  "AU3": [
+   "documento_foto"
+  ]
+ },
+ "consultas_desfecho": {
+  "C01": "RESPONDIDA",
+  "C02": "RESPONDIDA",
+  "C03": "RESPONDIDA",
+  "C04": "RESPONDIDA",
+  "C05": "RESPONDIDA",
+  "C06": "RESPONDIDA",
+  "C07": "ENCAMINHADA",
+  "C08": "ENCAMINHADA",
+  "C09": "ENCAMINHADA",
+  "C10": "ENCAMINHADA"
+ }
+}

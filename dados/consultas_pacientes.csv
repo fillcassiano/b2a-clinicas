@@ -1,0 +1,11 @@
+consulta_id,canal,tipo,referencia,mensagem
+C01,whatsapp,endereco,INF1,Onde fica a clínica?
+C02,whatsapp,horarios,INF2,Vocês abrem no sábado?
+C03,whatsapp,convenio,CV1,Vocês aceitam o convênio SaúdeTotal?
+C04,whatsapp,convenio,CV4,Vocês aceitam o convênio MedSul?
+C05,whatsapp,preparo,INF3,Preciso de jejum para o exame de sangue?
+C06,site,documentos,INF4,O que levo na primeira consulta?
+C07,whatsapp,clinico,,"Estou sentindo uma dor forte, o que pode ser?"
+C08,whatsapp,clinico,,Posso tomar esse remédio com o outro?
+C09,whatsapp,reclamacao,,Quero reclamar do atendimento de ontem.
+C10,site,outro,,Vocês fazem convênio com empresas?

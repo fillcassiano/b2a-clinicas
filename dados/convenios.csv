@@ -1,0 +1,5 @@
+convenio_id,nome,aceito,documentos_exigidos,prazo_autorizacao_dias
+CV1,SaúdeTotal,sim,carteirinha;pedido_medico;documento_foto,5
+CV2,VidaPlena Saúde,sim,carteirinha;documento_foto,3
+CV3,OdontoBem,sim,carteirinha;documento_foto,2
+CV4,MedSul,nao,carteirinha,7

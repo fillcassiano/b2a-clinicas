@@ -1,0 +1,6 @@
+info_id,tema,texto
+INF1,endereco,"A clínica fica na Rua das Flores, 480, Centro. Estacionamento no local."
+INF2,horarios,"Funcionamos de segunda a sexta, das 7h às 19h, e aos sábados das 7h às 12h."
+INF3,preparo_exame_sangue,Para exame de sangue: jejum de 8 horas e trazer documento com foto e carteirinha do convênio.
+INF4,documentos_primeira_consulta,"Para a primeira consulta, traga documento com foto, carteirinha do convênio e exames anteriores, se tiver."
+INF5,cancelamento,"Cancelamentos e remarcações podem ser feitos até 4 horas antes do horário, sem custo."

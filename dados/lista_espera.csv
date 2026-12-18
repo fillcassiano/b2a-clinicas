@@ -1,0 +1,6 @@
+espera_id,paciente_id,profissional_id,procedimento,disponibilidade,data_solicitacao
+E01,P17,PR1,Consulta,manha,2026-12-10
+E02,P18,PR3,Avaliação,tarde,2026-12-11
+E03,P19,PR2,Consulta,qualquer,2026-12-12
+E04,P20,PR5,Consulta,tarde,2026-12-13
+E05,P11,PR4,Consulta,manha,2026-12-14
