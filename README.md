@@ -1,7 +1,7 @@
-# Projeto Clínicas de Saúde — B2A Agentes de IA
+# Projeto Clínicas de Saúde: B2A Agentes de IA
 
 Empresa-modelo fictícia **Clínica Vida Plena** (clínica médica e
-odontológica — dados sintéticos, somente administrativos) com a cadeia
+odontológica, dados sintéticos, somente administrativos) com a cadeia
 principal de agentes construída e validada, no mesmo padrão do piloto da
 Distribuidora Horizonte. Desenho de referência:
 `~/workspace/goals/b2a-service-sales-launch/files/projeto-empresa-agentes-clinicas.md`
@@ -31,7 +31,7 @@ encaixes (`dados/aprovacao_encaixes.csv`) é cenário de simulação rotulado.
 
 Um validador independente por agente em `validacao/validar_agente_0X.py`,
 resultado real em `validacao/resultado_agente_0X.md`. **Status: 6/6
-agentes validados sem divergências** — risco ALTO 4/MÉDIO 4/BAIXO 6,
+agentes validados sem divergências**, risco ALTO 4/MÉDIO 4/BAIXO 6,
 4 encaixes propostos (3 aprovados), 6 autorizações (1 vencendo,
 1 aguardando documento, 1 negada), 10 atendimentos (6 respondidos,
 4 encaminhados).
